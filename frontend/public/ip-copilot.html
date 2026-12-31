@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f9ff">
+  <title>知产小助 · 商标预判</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='13' fill='%232457e6'/%3E%3Ccircle cx='18' cy='18' r='10' stroke='white' stroke-width='4' fill='none'/%3E%3Cpath d='M25 25L33 33' stroke='%23ffcb43' stroke-linecap='round' stroke-width='5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="copilot.css">
+  <script defer src="demo-engine.js"></script>
+  <script defer src="copilot.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="cat" viewBox="0 0 54 51">
+      <g stroke="#122d60" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
+        <path d="M7 25Q6 14 9 10L20 16Q27 13 34 15L43 8Q46 12 45 24C51 40 39 44 26 44C13 44 1 39 7 25Z" fill="#fff9ed"/>
+        <path d="M9 10Q11 4 22 4C29 3 35 6 36 11L16 16Z" fill="#2760ec" transform="rotate(-13 23 10)"/>
+        <path d="m19 4-2-2M6 29l-4-1m4 5-4 1m43-5 4-1m-4 5 4 1" />
+        <path d="M16 24v4m15-4v4" stroke-width="3.6"/>
+        <path d="M20 33q2 2 4-1 2 3 4 1m-5-3h2" fill="none" stroke-width="2"/>
+        <path d="M39 34l11 11q1 3-3 4L36 37Z" fill="#ffb628"/>
+        <circle cx="32.5" cy="26.5" r="11.5" fill="#ffca46"/>
+        <circle cx="32.5" cy="26.5" r="8" fill="#ecf7ff" stroke-width="1.7"/>
+        <path d="M33 25v4" stroke-width="4"/>
+      </g>
+    </symbol>
+  </svg>
+  <header id="header">
+    <div class="topbar">
+      <button type="button" class="brand" data-action="home" aria-label="知产小助首页">
+        <svg class="brand-icon" aria-hidden="true"><use href="#cat"/></svg>
+        <span>知产小助<sup>TM</sup></span>
+      </button>
+      <nav aria-label="主导航">
+        <button data-action="home" aria-current="page">商标预判</button>
+        <button data-action="history">我的报告</button>
+      </nav>
+      <div class="tools">
+        <button data-action="help"><span data-icon="help"></span>使用指南</button>
+        <button class="demo" data-action="scope"><i></i>演示模式</button>
+      </div>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="privacy"><span data-icon="shield"></span><span>仅使用本地虚构样本，未接入官方商标库。输入和图样留在本页。</span></footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="status" role="status" aria-live="polite"></div>
+  <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+  <noscript>启用 JavaScript 后即可开始对话和查看示例报告。</noscript>
+</body>
+</html>
